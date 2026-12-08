@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/logo-white.png">
-  <img src="assets/logo-black.png" alt="KB logo" width="220">
+  <img src="https://ik.imagekit.io/VRA/Extras/Logo/logo-white-kenil.png" alt="KB logo" width="220">
 </picture>
 
 # Hi, I'm Kenil Bhuva 👋
