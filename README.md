@@ -1,38 +1,102 @@
-<h1 align="center">Hi 👋, I'm Bhuva Kenil</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kenil6078&label=Profile%20views&color=0e75b6&style=flat" alt="kenil6078" /> </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-white.png">
+  <img src="assets/logo-black.png" alt="KB logo" width="220">
+</picture>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kenil6078" alt="kenil6078" /></a> </p>
+# Hi, I'm Kenil Bhuva 👋
 
-<p align="left"> <a href="https://twitter.com/@kenilbhuva20" target="blank"><img src="https://img.shields.io/twitter/follow/@kenilbhuva20?logo=twitter&style=for-the-badge" alt="@kenilbhuva20" /></a> </p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+%7C+Next.js+%7C+FastAPI;3D+WebGL+and+Scroll+Animations" alt="Full Stack Developer" />
 
-- 🔭 I’m currently working on **Web-devlopment**
+<br/>
 
-- 🌱 I’m currently learning **Html,Css,Scss,Tailwindcss,JavaScript,ReactJs,MERN**
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=netlify&logoColor=white)](https://kenil-me.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kenil-bhuva-21817a301)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kenilbhuva.dev@gmail.com)
 
-- 👯 I’m looking to collaborate on **Frontend Devloper**
+</div>
 
-- 🤝 I’m looking for help with **Solving Problems**
+---
 
-- 💬 Ask me about **ReactJs,Gsap,Locomotive,Lenish**
+## 🚀 About Me
 
-- 📫 How to reach me **kenilbhuva.dev@gmail.com**
+Full Stack Developer from Gujarat, India, building and deploying production web applications with **React, Next.js, Node.js, Express and FastAPI**.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@kenilbhuva20" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@kenilbhuva20" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/kenilbhuva" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kenilbhuva" height="30" width="40" /></a>
-<a href="https://fb.com/pareshbhuva" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="pareshbhuva" height="30" width="40" /></a>
-<a href="https://instagram.com/kenil_bhuva_01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="kenil_bhuva_01" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/bscitwala" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="bscitwala" height="30" width="40" /></a>
-</p>
+- 💼 **Web Developer (Full Stack)** at **VRA Studio, Surat** (July 2026 - Present)
+- 🌐 Delivered **5 live web projects**, including **2 for business clients**
+- 🎨 I enjoy responsive UI, **3D WebGL**, GSAP animation and technical SEO
+- 🔐 REST APIs, JWT authentication, Razorpay and Stripe
+- 🎓 BSc IT, CGPA **8.20/10** (2023 - 2026)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## 🛠️ Tech Stack
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kenil6078&show_icons=true&locale=en&layout=compact" alt="kenil6078" /></p>
+<div align="center">
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kenil6078&show_icons=true&locale=en" alt="kenil6078" /></p>
+### Frontend
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,redux,tailwind,sass,threejs&perline=10" alt="html,css,js,react,nextjs,redux,tailwind,sass,threejs" />
+<br/>
+<img src="https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP" />
+<img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL" />
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kenil6078&" alt="kenil6078" /></p>
+### Backend and AI
+<img src="https://skillicons.dev/icons?i=nodejs,express,py,fastapi&perline=10" alt="nodejs,express,py,fastapi" />
+<br/>
+<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/AWS_Bedrock-232F3E?style=for-the-badge" alt="AWS Bedrock" />
+
+### Database and Media
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,elasticsearch,redis&perline=10" alt="mongodb,mysql,supabase,elasticsearch,redis" />
+<br/>
+<img src="https://img.shields.io/badge/ImageKit-0450D5?style=for-the-badge" alt="ImageKit" />
+
+### Cloud, DevOps and Tools
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,vercel,netlify,git,github,postman,vscode&perline=10" alt="aws,docker,kubernetes,vercel,netlify,git,github,postman,vscode" />
+<br/>
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge" alt="Cursor" />
+
+### Payments and SEO
+<img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay" />
+<img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
+<img src="https://img.shields.io/badge/Search_Console-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="Google Search Console" />
+
+</div>
+
+## 💼 Client Work
+
+| Project | What I did | Link |
+|---|---|---|
+| **East Coast Lubricants** (B2B, Canada) | Responsive Next.js website with product lines, dealer portal access and technical SEO | [Live](https://www.eastcoastlubricant.com/) |
+| **VRA Studio** (3D animation and CGI) | Interactive WebGL website, ImageKit media delivery, SEO and social previews | [Live](https://vranimationstudio.netlify.app/) |
+
+## 📂 Projects
+
+| Project | About | Stack | Link |
+|---|---|---|---|
+| **Incident.ai** | Full-stack web app co-developed in a team of 2 | Full stack | [Live](https://incidentai-cohort.vercel.app/) |
+| **Movie Application** | Movie discovery with auth, search and favourites | React, Node, Express, MongoDB | [Live](https://genz-app-nine.vercel.app/) |
+| **macOS Portfolio** | Dock navigation and draggable windows | React, SCSS | [Live](https://kenil-me.netlify.app/) |
+| **Dog Studio** | Immersive scroll animations with 3D | React, GSAP, Three.js | [Code](https://github.com/kenil6078/Dog_Studio) |
+
+## 🏅 Certifications
+
+- [AI-Powered Cohort](https://drive.google.com/file/d/1HbwFva9xQNsF3T5dN-YqaoH6XQ7mlOQH/view) - Sheriyans Coding School
+- [Hackathon Participant](https://drive.google.com/file/d/1ybmCkqQaiYFqYzPkQQev-PabOeSe5PTn/view) - Sheriyans Coding School
+- [Webflow Frontend Certification](https://drive.google.com/file/d/1oRwG3ZGP9y_aFiNQrpzcPYHWWvvAMvpM/view)
+
+## 📊 GitHub Activity
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=kenil6078&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</div>
+
+---
+
+<div align="center">
+
+### 🤝 Let's build something together
+**kenilbhuva.dev@gmail.com**
+
+</div>
